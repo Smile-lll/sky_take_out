@@ -1,0 +1,17 @@
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\controller\DeptController.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\controller\EmpController.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\mapper\DeptMapper.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\mapper\EmpExprMapper.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\mapper\EmpMapper.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\pojo\Dept.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\pojo\Emp.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\pojo\EmpExpr.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\pojo\InsertEmpInfo.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\pojo\PageResult.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\pojo\Result.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\pojo\ShowPage.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\service\DeptService.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\service\EmpService.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\service\impl\DeptServiceImpl.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\service\impl\EmpServiceImpl.java
+D:\JavaLearning\Tlias\Tlias_Management\src\main\java\edu\sdu\TliasManagementApplication.java
